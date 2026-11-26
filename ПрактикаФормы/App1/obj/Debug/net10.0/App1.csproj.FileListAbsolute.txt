@@ -1,0 +1,14 @@
+/Users/ivan/Desktop/VsCode/PracForm/App1/obj/Debug/net10.0/App1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ivan/Desktop/VsCode/PracForm/App1/obj/Debug/net10.0/App1.AssemblyInfoInputs.cache
+/Users/ivan/Desktop/VsCode/PracForm/App1/obj/Debug/net10.0/App1.AssemblyInfo.cs
+/Users/ivan/Desktop/VsCode/PracForm/App1/obj/Debug/net10.0/App1.csproj.CoreCompileInputs.cache
+/Users/ivan/Desktop/VsCode/PracForm/App1/bin/Debug/net10.0/App1
+/Users/ivan/Desktop/VsCode/PracForm/App1/bin/Debug/net10.0/App1.deps.json
+/Users/ivan/Desktop/VsCode/PracForm/App1/bin/Debug/net10.0/App1.runtimeconfig.json
+/Users/ivan/Desktop/VsCode/PracForm/App1/bin/Debug/net10.0/App1.dll
+/Users/ivan/Desktop/VsCode/PracForm/App1/bin/Debug/net10.0/App1.pdb
+/Users/ivan/Desktop/VsCode/PracForm/App1/obj/Debug/net10.0/App1.dll
+/Users/ivan/Desktop/VsCode/PracForm/App1/obj/Debug/net10.0/refint/App1.dll
+/Users/ivan/Desktop/VsCode/PracForm/App1/obj/Debug/net10.0/App1.pdb
+/Users/ivan/Desktop/VsCode/PracForm/App1/obj/Debug/net10.0/App1.genruntimeconfig.cache
+/Users/ivan/Desktop/VsCode/PracForm/App1/obj/Debug/net10.0/ref/App1.dll
